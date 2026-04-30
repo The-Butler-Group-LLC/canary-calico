@@ -10,11 +10,11 @@ require (
 	github.com/Microsoft/hcsshim v0.14.1
 	github.com/apparentlymart/go-cidr v1.1.0
 	github.com/approvals/go-approval-tests v1.10.0
-	github.com/aws/aws-sdk-go-v2 v1.41.6
+	github.com/aws/aws-sdk-go-v2 v1.41.7
 	github.com/aws/aws-sdk-go-v2/config v1.32.16
-	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.18.22
+	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.18.23
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.297.1
-	github.com/aws/smithy-go v1.25.0
+	github.com/aws/smithy-go v1.25.1
 	github.com/bits-and-blooms/bitset v1.24.4
 	github.com/buger/jsonparser v1.1.2
 	github.com/container-storage-interface/spec v1.9.0
