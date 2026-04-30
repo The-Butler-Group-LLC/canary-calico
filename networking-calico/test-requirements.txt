@@ -23,5 +23,5 @@ extras # Needed for latest testrepository
 etcd3gw
 neutron
 neutron-lib
-mock>=3.0.0 # BSD
+mock>=5.2.0 # BSD
 pyroute2 # Apache v2
